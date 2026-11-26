@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.sarlamills.bis",
+    "sha256_cert_fingerprints": ["24:9F:4B:70:D3:81:A8:2C:F1:76:AC:D4:F7:FF:A6:38:B0:1E:6F:08:E8:3D:C2:57:FB:F6:B8:6F:3F:50:38:58"]
+  }
+}]
